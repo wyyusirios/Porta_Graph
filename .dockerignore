@@ -1,0 +1,16 @@
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
+backend/bd
+frontend/dist
+frontend/.verification
+.verification
+**/*.log
+.git
+.github
+third-party
+*.md
+*.bat
+backend/test
+frontend/test
